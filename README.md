@@ -42,3 +42,8 @@ Skills in this repo are intentionally **domain-agnostic**. Each project provides
 - `AGENTS.md` at the project root (automatically loaded by Antigravity)
 - `docs/PROJECT.md` for active roadmap and stage gates
 - Optional per-project overrides in `<project>/.agents/skills/<name>/SKILL.md` (workspace skills take precedence over global skills).
+
+## License & Third-Party Attributions
+
+- Licensed under the [MIT License](./LICENSE).
+- Pattern attributions and upstream open-source references are documented in [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md).
